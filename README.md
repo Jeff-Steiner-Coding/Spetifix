@@ -1,4 +1,3 @@
-# Spetifix
 # Spetifix · 本地 AI 学习台 / A Local AI Study Desk
 
 [中文](#zh) · [English](#en)
